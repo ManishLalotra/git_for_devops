@@ -1,0 +1,10 @@
+ 6  git add testing.py
+    7  git status
+    8  git commit -m "add testing files"
+    9  git status
+   10  rm testing.py
+   11  ls
+   12  git status
+   13  git restore testing.py
+   14  ls
+   15  vi git_cmd.txt
